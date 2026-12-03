@@ -12,7 +12,7 @@ import (
 )
 
 const (
-	libraryVersion = "v10.1.1"
+	libraryVersion = "v10.2.0"
 	defaultBaseURL = "https://api.cloudscale.ch/"
 	userAgent      = "cloudscale/" + libraryVersion
 	mediaType      = "application/json"
