@@ -14,7 +14,7 @@ import (
 	"github.com/cloudscale-ch/cloudscale-go-sdk/v10"
 )
 
-const DefaultImageSlug = "debian-11"
+const DefaultImageSlug = "debian-13"
 
 func createServer(t *testing.T, createRequest *cloudscale.ServerRequest) (*cloudscale.Server, error) {
 	t.Helper()

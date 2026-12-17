@@ -52,7 +52,7 @@ To use the `cloudscale-go-sdk` for managing your cloudscale.ch resources, follow
        createRequest := &cloudscale.ServerRequest{
            Name:    "example-server",
            Flavor:  "flex-8-2",
-           Image:   "debian-11",
+           Image:   "debian-13",
            Zone:    "rma1",
            SSHKeys: []string{"<KEY>"},
        }
